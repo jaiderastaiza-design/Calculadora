@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Calculadora</title>
+</head>
+
+<body>
+
+<h1 id="titulo">CALCULADORA BÁSICA</h1>
+
+<input type="text" id="pantalla" readonly>
+
+<br><br>
+
+<button onclick="agregar('7')">7</button>
+<button onclick="agregar('8')">8</button>
+<button onclick="agregar('9')">9</button>
+<button id="sumar">+</button>
+
+<br><br>
+
+<button onclick="agregar('4')">4</button>
+<button onclick="agregar('5')">5</button>
+
+<button onclick="agregar('6')">6</button>
+<button id="restar">-</button>
+
+<br><br>
+
+<button onclick="agregar('1')">1</button>
+<button onclick="agregar('2')">2</button>
+<button onclick="agregar('3')">3</button>
+<button id="multi">*</button>
+
+<br><br>
+
+<button onclick="agregar('0')">0</button>
+<button id="dividir">/</button>
+<button onclick="borrar()">C</button>
+<button id="resultado">=</button>
+
+<script src="calculadora.js"></script>
+
+</body>
+</html>
